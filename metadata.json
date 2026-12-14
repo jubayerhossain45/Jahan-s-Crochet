@@ -1,0 +1,6 @@
+{
+  "name": "Jahan's Crochet",
+  "description": "Made with Love, Crafted by Hand. A minimalist handmade crochet boutique offering bags, scarves, girls' accessories, and mufflers in Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
