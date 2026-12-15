@@ -113,7 +113,7 @@ export const products = [
       "Deep brown textured ribbed muffler crafted for cool evenings and winter mornings. Soft, breathable, and hand-finished with neat tassel ends.",
     images: [
       "/images/products/muffler-espresso-1.jpeg",
-      "/images/products/muffler-espresso-2.svg",
+      "/images/products/muffler-espresso-2.png",
     ],
     colors: ["Espresso Brown", "Warm Taupe"],
     stock: 6,
@@ -122,13 +122,13 @@ export const products = [
   },
   {
     id: 6,
-    name: "Pearl Center Crochet Hair Bow Clip",
+    name: "Crochet coasters",
     category: "Girls' Accessories",
-    price: 320,
+    price: 420,
     description:
-      "Delicate hand-knotted crochet bow mounted on a smooth alligator hair clip with a faux pearl center. Ideal for everyday outfits or gifting.",
+      "Delicate hand-knotted crochet bow mounted on a smooth alligator  coasters with a faux pearl center. Ideal for everyday outfits or gifting.",
     images: [
-      "/images/products/acc-bow-1.svg",
+      "/images/products/acc-bow-1.jpg",
       "/images/products/acc-bow-2.svg",
     ],
     colors: ["Blush Pink", "Ivory"],
@@ -140,15 +140,15 @@ export const products = [
     id: 7,
     name: "Woven Market Mesh Tote",
     category: "Crochet Bags",
-    price:1600,
+    price:1800,
     description:
       "Breathable open-weave crochet market bag crafted from sturdy 100% cotton cord. Folds flat when empty and expands naturally to carry books or fresh produce.",
     images: [
-      "/images/products/bag-mesh-1.svg",
-      "/images/products/bag-mesh-2.svg",
+      "/images/products/bag-mesh-1.png",
+      "/images/products/bag-mesh-2.png",
     ],
     colors: ["Natural Ecru", "Sand"],
-    stock: 0, // Example of an out-of-stock item displaying "SOLD OUT"
+    stock: 4, // Example of an out-of-stock item displaying "SOLD OUT"
     featured: false,
     createdAt: "2026-11-28",
   },
@@ -161,7 +161,7 @@ export const products = [
       "Plush oatmeal-toned muffler featuring alternating bobble and half-double crochet rows for tactile warmth and artisanal character.",
     images: [
       "/images/products/muffler-oatmeal-1.jpeg",
-      "/images/products/muffler-oatmeal-2.svg",
+      "/images/products/muffler-oatmeal-2.png",
     ],
     colors: ["Oatmeal Cream", "Muted Cocoa"],
     stock: 4,
