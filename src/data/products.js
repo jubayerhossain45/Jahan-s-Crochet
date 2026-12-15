@@ -42,7 +42,7 @@ export const products = [
     id: 1,
     name: "Ivory Daisy Crochet Tote Bag",
     category: "Crochet Bags",
-    price: 950,
+    price: 1600,
     description:
       "Hand-crocheted cotton tote bag adorned with subtle daisy motif squares and reinforced braided shoulder straps. Spacious enough for daily essentials, notebooks, and a light scarf.",
     images: [
@@ -59,7 +59,7 @@ export const products = [
     id: 2,
     name: "Dusty Rose Crossbody Pouch",
     category: "Crochet Bags",
-    price: 780,
+    price: 1300,
     description:
       "A compact, structured crochet crossbody pouch crafted in dusty rose yarn with a textured puff-stitch flap and knotted strap for effortless everyday styling.",
     images: [
@@ -75,7 +75,7 @@ export const products = [
     id: 3,
     name: "Heirloom Lace Edge Crochet Scarf",
     category: "Scarves",
-    price: 1150,
+    price:1500,
     description:
       "Lightweight yet cozy long scarf finished with delicate scalloped edges. Spun from soft combed cotton-blend yarn that drapes gently across the shoulders.",
     images: [
@@ -90,9 +90,9 @@ export const products = [
   },
   {
     id: 4,
-    name: "Blossom Crochet Hair Scrunchie Set",
+    name: "Blossom Crochet neckwork",
     category: "Girls' Accessories",
-    price: 380,
+    price:350,
     description:
       "A charming pair of hand-ruffled crochet hair scrunchies designed to hold hair gently without creasing. Finished in soft pastel and neutral yarn shades.",
     images: [
@@ -108,7 +108,7 @@ export const products = [
     id: 5,
     name: "Ribbed Espresso Winter Muffler",
     category: "Mufflers",
-    price: 1050,
+    price: 1600,
     description:
       "Deep brown textured ribbed muffler crafted for cool evenings and winter mornings. Soft, breathable, and hand-finished with neat tassel ends.",
     images: [
@@ -140,7 +140,7 @@ export const products = [
     id: 7,
     name: "Woven Market Mesh Tote",
     category: "Crochet Bags",
-    price: 690,
+    price:1600,
     description:
       "Breathable open-weave crochet market bag crafted from sturdy 100% cotton cord. Folds flat when empty and expands naturally to carry books or fresh produce.",
     images: [
@@ -156,7 +156,7 @@ export const products = [
     id: 8,
     name: "Oatmeal Bobble Stitch Muffler",
     category: "Mufflers",
-    price: 1200,
+    price: 1650,
     description:
       "Plush oatmeal-toned muffler featuring alternating bobble and half-double crochet rows for tactile warmth and artisanal character.",
     images: [
@@ -186,7 +186,7 @@ export const products = [
   },
   {
     id: 10,
-    name: "Warm Sand Shawl Scarf",
+    name: "Warm Sand bandana",
     category: "Scarves",
     price: 1350,
     description:
